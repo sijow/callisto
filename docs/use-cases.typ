@@ -3,7 +3,7 @@
 #[
   #set page(margin: (left: 20mm))
 
-  #import "@local/callisto:0.3.0"
+  #import "@local/callisto:0.3.1"
   
   #set text(font: "Pennstander")
   #show math.equation: set text(font: "Pennstander Math")
@@ -18,7 +18,7 @@
 #counter(heading).update(0)
 
 #[
- #import "@local/callisto:0.3.0"
+ #import "@local/callisto:0.3.1"
  #set heading(numbering: "1.")
  
  = Introduction
@@ -35,7 +35,7 @@
 #pagebreak()
 
 #[
-  #import "@local/callisto:0.3.0"
+  #import "@local/callisto:0.3.1"
   #let (source, output, errors) = callisto.config(
     nb: path("example.ipynb"),
   )
@@ -54,7 +54,7 @@
 #pagebreak()
 
 #[
-  #import "@local/callisto:0.3.0"
+  #import "@local/callisto:0.3.1"
   #let (output, execute, evaluate, stage-notebook) = callisto.config(
     nb: path("export.ipynb"),
     kernel: "python3",

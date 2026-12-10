@@ -15,7 +15,7 @@ Render a full notebook:
   <td width="50%">
 
   ```typst
-  #import "@preview/callisto:0.3.0"
+  #import "@preview/callisto:0.3.1"
 
   #set text(font: "Pennstander")
   #show math.equation: set text(
@@ -43,7 +43,7 @@ Or include the notebook as a section of a larger document:
   <td width="50%">
 
   ```typst
-  #import "@preview/callisto:0.3.0"
+  #import "@preview/callisto:0.3.1"
 
   #set heading(numbering: "1.")
 
@@ -74,7 +74,7 @@ For each kind of item there's a function to extract it:
   <td width="50%">
 
   ```typst
-  #import "@preview/callisto:0.3.0"
+  #import "@preview/callisto:0.3.1"
 
   #let (source, output, errors) = callisto.config(
     nb: path("example.ipynb"),
@@ -107,7 +107,7 @@ Export code blocks to a Jupyter notebook and render the results:
   <td width="50%">
 
   ``````typst
-  #import "@preview/callisto:0.3.0"
+  #import "@preview/callisto:0.3.1"
 
   #let (output, execute, evaluate,
       stage-notebook) = callisto.config(
@@ -161,13 +161,13 @@ You can share the exported notebook together with your Typst file, it's all one 
 
 The following tutorials are meant to be read in order:
 
-1. [Rendering tutorial](https://github.com/sijow/callisto/blob/v0.3.0/docs/tutorial-render.md)
-1. [Extraction tutorial](https://github.com/sijow/callisto/blob/v0.3.0/docs/tutorial-extract.md)
-1. [Export and Execution tutorial](https://github.com/sijow/callisto/blob/v0.3.0/docs/tutorial-export.md)
+1. [Rendering tutorial](https://github.com/sijow/callisto/blob/v0.3.1/docs/tutorial-render.md)
+1. [Extraction tutorial](https://github.com/sijow/callisto/blob/v0.3.1/docs/tutorial-extract.md)
+1. [Export and Execution tutorial](https://github.com/sijow/callisto/blob/v0.3.1/docs/tutorial-export.md)
 
 ## Reference Manual
 
-See the [reference manual](docs/callisto-manual.pdf) for all functions, available settings and additional examples.
+See the [reference manual](https://raw.githubusercontent.com/sijow/callisto/v0.3.1/docs/callisto-manual.pdf) for all functions, available settings and additional examples.
 
 ## See Also
 

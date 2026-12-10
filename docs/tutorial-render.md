@@ -18,7 +18,7 @@ We will use the [`example.ipynb`](example.ipynb) notebook. To compile the Typst 
 We start by importing the latest version of the package:
 
 ```typst
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 ```
 
 We can now call functions such as `callisto.render(nb: path("example.ipynb"))`, but it is more convenient to configure these functions to work with a particular notebook:

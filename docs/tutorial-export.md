@@ -21,7 +21,7 @@ Available kernels:
 In this example we have the `ir` kernel for R, the `julia-1.11` kernel for Julia and the `python3` kernel for Python. Let's configure Callisto to use the Python kernel:
 
 ```typst
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let (execute, stage-notebook) = callisto.config(
   nb: path("export.ipynb"),

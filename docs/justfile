@@ -1,4 +1,4 @@
-all: use-cases handler-trees
+all: use-cases handler-trees manual
 
 use-cases:
     typst c use-cases.typ 'use-cases-{p}.png'
@@ -7,6 +7,8 @@ handler-trees:
     typst c --root=.. handler-tree.typ handler-tree.svg
     typst c --root=.. handler-tree-placeholders.typ handler-tree-placeholders.svg
 
+manual:
+    typst c --root=.. callisto-manual.typ
 
 export:
     typst eval --root=.. --input callisto-export=true --in use-cases.typ \

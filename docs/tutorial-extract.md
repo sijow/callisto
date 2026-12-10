@@ -13,7 +13,7 @@ Let's say we want to extract some part of the notebook. For example, the `plot1`
 We will need new Callisto functions for that. Let's configure them:
 
 ```typst
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let (source, display, result, output, outputs) = callisto.config(
    nb: path("example.ipynb"),
@@ -222,7 +222,7 @@ Sometimes it's useful to disable a format that would normally be used by Callist
 A more global fix would be to remove `text/latex` from the list of formats to use:
 
 ```typst
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let formats = callisto.default-formats.filter(f => f != "text/latex")
 

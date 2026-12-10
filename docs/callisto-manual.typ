@@ -22,7 +22,7 @@
 The main functionality of Callisto is exposed through reading-rendering and export-execution functions. These functions accept keyword arguments called _settings_. All functions accepts the same settings and can be preconfigured together using a single #func[config] call. For example, the following configures the `render` and `errors` functions to read from the file `notebook.ipynb`:
 
 ```typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let (render, errors) = callisto.config(nb: path("notebook.ipynb"))
 
@@ -524,7 +524,7 @@ This function is used by `stage-notebook` to prepare the notebook dictionary, bu
 Here Callisto is not used to render notebooks but to add a notebook as attachment to the compiled PDF. The notebook contains a cell for every Python code block found in the document.
 
 ``````typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #context pdf.attach(
   "notebook.ipynb",
@@ -635,7 +635,7 @@ Here is a complete workflow using show rules to select code blocks for execution
   Example:
 
   ``````typ
-  #import "@preview/callisto:0.3.0"
+  #import "@preview/callisto:0.3.1"
 
   #let (execute, stage-notebook) = callisto.config(
     nb: path("export.ipynb"),
@@ -682,7 +682,7 @@ That's it: the next time you compile `document.typ`, Callisto will read the exec
 In this example, we just exported some code blocks using #func[execute]. Here is a more comprehensive example that also uses #func[export] and #func[evaluate]:
 
 ``````typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let (execute, export, evaluate, stage-notebook) = callisto.config(
   nb: path("export.ipynb"),
@@ -762,7 +762,7 @@ Several notebooks can be used independently of each other in the same Typst docu
 The #setting[nb] and #setting[export-name] settings must have distinct values for each export. Here is a complete example:
 
 ``````typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let (execute: execute-python, stage-notebook: stage-python) = callisto.config(
   nb: path("export-python.ipynb"),
@@ -840,7 +840,7 @@ typst eval --input callisto-export=true --in document.typ \
 Even better: we can use the #func(content: `callisto.export-names`)[export-names] function to automatically find and stage all the notebooks under the same label. Here is a complete example:
 
 ```typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let (execute: execute-a,) = callisto.config(
   nb: path("export-python-a.ipynb"),
@@ -1033,7 +1033,7 @@ The returned dictionary includes preconfigured versions of all the functions fro
 Full example:
 
 ```typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let (output, render, template) = callisto.config(
   nb: path("notebook.ipynb"),
@@ -1352,7 +1352,7 @@ This works like #setting[handlers], but allows registering new handlers, for exa
 For example one can register a handler for the `model/obj` MIME type to render cell outputs that hold 3D models in the OBJ format:
 
 ```typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 #import "@preview/maquette:0.1.0": render-obj
 
 #let obj-handler(data, ..args) = render-obj(
@@ -1622,7 +1622,7 @@ Example:
 And a minimal example without rendering (the notebook is prepared for export but not read back):
 
 ```typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #callisto.export(`2+2`)
 #callisto.export(`2+3`)
@@ -1652,7 +1652,7 @@ This setting is useful for manipulating cell outputs in documents that use #link
 For example, we can transform a NumPy vector into a Typst math `vec`, to typeset as part of a formula. Here is a complete example:
 
 ``````typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let (output, execute, stage-notebook) = callisto.config(
   nb: path("export.ipynb"),
@@ -2308,7 +2308,7 @@ Note: The `code-cell-output` handler receives the cell as positional argument. I
 #[
 #show raw: set block(breakable: true)
 ```typ
-#import "@preview/callisto:0.3.0"
+#import "@preview/callisto:0.3.1"
 
 #let _fill = rgb(233, 236, 239)
 #let _inset = 8pt

@@ -92,6 +92,7 @@
 #assert.eq(cells(range(20)).len(), 9)
 // Negative index works
 #assert.ne(cell(-1), none)
+#assert.eq(sources((1, -1)).first().text, "A raw cell")
 
 #assert("`aa` not defined" in error())
 

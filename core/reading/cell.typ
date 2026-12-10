@@ -148,7 +148,16 @@
   for s in util.ensure-array(spec) {
     indices += _cell-indices(s, cells-of-type, all-cells, cfg: cfg)
   }
-  return indices.dedup().sorted().map(i => all-cells.at(i))
+  let n = indices.len()
+  return indices
+    // Convert negative indices to normal indices
+    .map(x => if x >= 0 { x } else { n - x })
+    // Don't select the same cell several times
+    .dedup()
+    // Select cells in notebook order
+    .sorted()
+    // Get cells
+    .map(i => all-cells.at(i))
 }
 
 // Cell selector: return an array of cells according to the cell specification.

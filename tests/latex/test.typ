@@ -1,3 +1,7 @@
+#import "/callisto.typ"
+
+#callisto.output(nb: path("statsmodels.ipynb"), 3)
+
 #import "/core/latex.typ"
 
 #let src = ```

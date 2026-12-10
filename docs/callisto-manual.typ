@@ -1503,6 +1503,8 @@ Currently available built-in themes:
 
 - `notebook`: renders cells in a style similar to the Jupyter graphical interface, with code cell execution counts shown in square brackets in the left margin.
 
+- `notebook-grid`: similar to `notebook`, but using a grid for layout of the execution count and cell output, so the execution count is shown in the text area rather than the margin.
+
 - `neat`: a simpler theme, more appropriate for regular documents such such as reports. This theme provides a document template.
 
 - `plain`: a theme that adds no additional styling on the notebook content, except for the rendering of ANSI escape sequences (see the #setting[console-text] setting).
@@ -1732,7 +1734,7 @@ Apart from the functions described in the previous sections, the top-level Calli
 
 #function-doc(`themes`)
 
-A dictionary holding the built-in #link(<themes>)[themes]: `plain`, `notebook` and `neat`.
+A dictionary holding the built-in #link(<themes>)[themes]: `plain`, `notebook`, `notebook-grid` and `neat`.
 
 #function-doc(`default-formats`)
 

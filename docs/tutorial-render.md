@@ -208,7 +208,7 @@ By default, cells are rendered with the "notebook" theme, which adds some stylin
 #render(theme: "neat")
 ```
 
-There is also the "plain" theme which renders elements without any styling.
+There is also the "notebook-grid" theme which renders the execution count and cell output in a grid (rather than placing the execution count in the margin) and the "plain" theme which renders elements without any styling.
 
 Use `callisto.config(..., theme: "neat")` to apply the theme globally for all `render` calls.
 

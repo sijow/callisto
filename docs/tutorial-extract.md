@@ -99,7 +99,7 @@ In the common case where the cell produces one output and we don't care about th
 Why use `output`, `display`, etc. when `Out` also gives a cell's output?
 `Out` renders the whole cell output, and depending on the selected [theme](tutorial-render.md#Themes) it can return complex content that includes much more than the output items. With `output` and friends we can get a single item in a predictable format: for example `display("plot2")` returns an `image` element and `result("plot2")` returns an `str` value.
 
-The way this works is that theme handlers are only used during rendering. So with the "notebook" theme for example, errors are shown with a backtrace in a red block when we call `render` or `Cell` or `Out`, which are all rendering functions, but the `output` and `error` functions will still return the short error string (unless the [`apply-theme`](out/callisto-manual.pdf#nameddest=setting:apply-theme) setting is explicitly set to `true`).
+The way this works is that theme handlers are only used during rendering. So with the "notebook" theme for example, errors are shown with a backtrace in a red block when we call `render` or `Cell` or `Out`, which are all rendering functions, but the `output` and `error` functions will still return the short error string (unless the [`apply-theme`](https://raw.githubusercontent.com/sijow/callisto/v0.3.1/docs/out/callisto-manual.pdf#nameddest=setting:apply-theme) setting is explicitly set to `true`).
 
 
 ## Dealing with Multiple Output Items
@@ -207,7 +207,7 @@ We can also use the special value `auto` as an element of the array given to `fo
 #output("plot1", format: ("image/png", auto))
 ```
 
-Every value given in `format` must have a matching handler function to process values of that format. To add support for a new format we can register our own handlers with the `new-handlers` setting, see the [reference manual](out/callisto-manual.pdf#nameddest=setting:new-handlers).
+Every value given in `format` must have a matching handler function to process values of that format. To add support for a new format we can register our own handlers with the `new-handlers` setting, see the [reference manual](https://raw.githubusercontent.com/sijow/callisto/v0.3.1/docs/out/callisto-manual.pdf#nameddest=setting:new-handlers).
 
 ### Disabling a format
 

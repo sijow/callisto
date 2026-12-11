@@ -202,7 +202,7 @@ After export and execution, the `execute` call will render the notebook cell tha
 
 <img src="screenshots/placeholder-execute.png" alt="Placeholder for execute call" width=430>
 
-The value used as placeholder can be configured with the `placeholder` setting (see the [reference manual](out/callisto-manual.pdf#nameddest=setting:placeholder)).
+The value used as placeholder can be configured with the `placeholder` setting (see the [reference manual](https://raw.githubusercontent.com/sijow/callisto/v0.3.1/docs/out/callisto-manual.pdf#nameddest=setting:placeholder)).
 
 ### Hiding the Cell Source or Output
 
@@ -295,4 +295,4 @@ Can we do this with `evaluate`? Not quite, unfortunately: `evaluate` is like `ex
 
 ## Next
 
-See the [reference manual](out/callisto-manual.pdf#nameddest=export-and-execution) for more information on the export/execute functionality, including an example where several notebooks are exported from the same Typst document.
+See the [reference manual](https://raw.githubusercontent.com/sijow/callisto/v0.3.1/docs/out/callisto-manual.pdf#nameddest=export-and-execution) for more information on the export/execute functionality, including an example where several notebooks are exported from the same Typst document.

@@ -178,7 +178,7 @@ Here the same execution result is used twice in the document: the `#output("squa
 
 If you try to compile the above example, during the export/execution phase you will see the following before execution is complete:
 
-<img src="placeholder-output.png" alt="Placeholder for output call" width=400>
+<img src="screenshots/placeholder-output.png" alt="Placeholder for output call" width=400>
 
 The dashed rectangles are placeholders. This feature is enabled by default for notebooks that use the export functionality (when the `kernel` setting is set), to make compilation possible when the notebook is not yet exported/executed.
 
@@ -200,9 +200,9 @@ random.randint(0, 5)
 
 After export and execution, the `execute` call will render the notebook cell that contains this code (using the cell position for disambiguation if necessary). If we then change the code block in the Typst document, for example replacing the second line with `random.randint(0, 6)`, the `execute` call won't find a corresponding cell anymore and will instead show the code block itself as placeholder, with dashed stroke:
 
-<img src="placeholder-execute.png" alt="Placeholder for execute call" width=430>
+<img src="screenshots/placeholder-execute.png" alt="Placeholder for execute call" width=430>
 
-The value used as placeholder can be configured with the `placeholder` setting (see the [reference manual](callisto-manual.pdf#nameddest=setting:placeholder)).
+The value used as placeholder can be configured with the `placeholder` setting (see the [reference manual](out/callisto-manual.pdf#nameddest=setting:placeholder)).
 
 ### Hiding the Cell Source or Output
 
@@ -295,4 +295,4 @@ Can we do this with `evaluate`? Not quite, unfortunately: `evaluate` is like `ex
 
 ## Next
 
-See the [reference manual](callisto-manual.pdf#nameddest=export-and-execution) for more information on the export/execute functionality, including an example where several notebooks are exported from the same Typst document.
+See the [reference manual](out/callisto-manual.pdf#nameddest=export-and-execution) for more information on the export/execute functionality, including an example where several notebooks are exported from the same Typst document.

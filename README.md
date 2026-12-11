@@ -24,14 +24,14 @@ Render a full notebook:
   #set heading(numbering: "I.")
 
   #callisto.render(
-    nb: path("notebook.ipynb"),
+    nb: path("docs/example.ipynb"),
     (0, 1), // first two cells
   )
   ```
 
   </td>
   <td width="50%">
-  <img src="docs/use-cases-1.png" alt="rendered notebook with Typst styling">
+  <img src="docs/out/use-cases-1.png" alt="rendered notebook with Typst styling">
   </td>
   </tr>
 </table>
@@ -51,7 +51,7 @@ Or include the notebook as a section of a larger document:
   Some text.
   
   #callisto.render(
-    nb: path("notebook.ipynb"),
+    nb: path("docs/example.ipynb"),
     theme: "neat",
     cmarker: (h1-level: 2), // subsection
     (0, 1),
@@ -60,7 +60,7 @@ Or include the notebook as a section of a larger document:
 
   </td>
   <td width="50%">
-  <img src="docs/use-cases-2.png" alt="Typst document with section from notebook">
+  <img src="docs/out/use-cases-2.png" alt="Typst document with section from notebook">
   </td>
   </tr>
 </table>
@@ -77,7 +77,7 @@ For each kind of item there's a function to extract it:
   #import "@preview/callisto:0.3.1"
 
   #let (source, output, errors) = callisto.config(
-    nb: path("example.ipynb"),
+    nb: path("docs/example.ipynb"),
   )
 
   The source of the "plot1" cell:
@@ -93,7 +93,7 @@ For each kind of item there's a function to extract it:
 
   </td>
   <td width="50%">
-  <img src="docs/use-cases-3.png" alt="Independent rendering of cell source and output">
+  <img src="docs/out/use-cases-3.png" alt="Independent rendering of cell source and output">
   </td>
   </tr>
 </table>
@@ -111,7 +111,7 @@ Export code blocks to a Jupyter notebook and render the results:
 
   #let (output, execute, evaluate,
       stage-notebook) = callisto.config(
-    nb: path("export.ipynb"),
+    nb: path("docs/export.ipynb"),
     kernel: "python3",
     theme: "neat",
   )
@@ -147,7 +147,7 @@ Export code blocks to a Jupyter notebook and render the results:
 
   </td>
   <td width="50%">
-  <img src="docs/use-cases-4.png" alt="SymPy code in Typst raw block with result rendered underneath">
+  <img src="docs/out/use-cases-4.png" alt="SymPy code in Typst raw block with result rendered underneath">
   </td>
   </tr>
 </table>
@@ -167,7 +167,7 @@ The following tutorials are meant to be read in order:
 
 ## Reference Manual
 
-See the [reference manual](https://raw.githubusercontent.com/sijow/callisto/v0.3.1/docs/callisto-manual.pdf) for all functions, available settings and additional examples.
+See the [reference manual](https://raw.githubusercontent.com/sijow/callisto/v0.3.1/docs/out/callisto-manual.pdf) for all functions, available settings and additional examples.
 
 ## See Also
 

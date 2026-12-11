@@ -27,7 +27,7 @@ We can now call functions such as `callisto.render(nb: path("example.ipynb"))`, 
 #let (render, Cell, In, Out) = callisto.config(nb: path("example.ipynb"))
 ```
 
-The `config` call returns Callisto functions preconfigured with our settings. For a list of all functions (and their parameters) that can be configured with `config`, see the [reference manual](callisto-manual.pdf). Here we only set the notebook, and from all the returned functions we only assign `render`, `Cell`, `In` and `Out`. Now let's use them!
+The `config` call returns Callisto functions preconfigured with our settings. For a list of all functions (and their parameters) that can be configured with `config`, see the [reference manual](out/callisto-manual.pdf). Here we only set the notebook, and from all the returned functions we only assign `render`, `Cell`, `In` and `Out`. Now let's use them!
 
 
 ## Rendering Whole Notebooks
@@ -51,7 +51,7 @@ The content is converted to Typst so it can be styled with show/set rules!
 
 A common use case is to include a notebook as a chapter or section in a larger document, maybe for a computation-heavy chapter. In this case it might be useful to control the level of headings generated from Markdown. For example we might want the top-level headings in the notebook to be used as level 2 headings in Typst.
 
-Callisto uses [cmarker](https://github.com/SabrinaJewson/cmarker.typ) to parse Markdown and convert it to Typst content. The [`cmarker` setting](callisto-manual.pdf#nameddest=setting:cmarker) can be used to configure this conversion. In particular we can set the `h1-level` field to shift the levels of Markdown headings:
+Callisto uses [cmarker](https://github.com/SabrinaJewson/cmarker.typ) to parse Markdown and convert it to Typst content. The [`cmarker` setting](out/callisto-manual.pdf#nameddest=setting:cmarker) can be used to configure this conversion. In particular we can set the `h1-level` field to shift the levels of Markdown headings:
 
 ```typst
 = Results
@@ -121,7 +121,7 @@ In the calls `#render(0)`, `#render("plot1")` and `#render(((0, -1))` the argume
 
 Instead of selecting code cells by label, we can use the *execution count*: When a cell is executed, Jupyter gives it a count shown as `[1]` or `[2]` in the margin in the Jupyter interface:
 
-<img src="cell-plot1.png" alt="plot 1 cell with execution count 2" width=400>
+<img src="screenshots/cell-plot1.png" alt="plot 1 cell with execution count 2" width=400>
 
 Here we see that the cell `"plot1"` has execution count 2, and we can use it to select the cell:
 
@@ -161,7 +161,7 @@ To render the whole cell (input and output) we can do:
 #Cell("plot3")
 ```
 
-What's the difference then between `#render("plot3")` and `#Cell("plot3")`? A `render` call looks at the cell specification and renders "anything that matches". This could be many cells, or no cell at all. On the other hand a `Cell` call is meant to render exactly one cell. It will raise an error if zero or several matching cells are found (unless the *placeholder* feature is enabled, the [reference manual](callisto-manual.pdf#nameddest=setting:placeholder)).
+What's the difference then between `#render("plot3")` and `#Cell("plot3")`? A `render` call looks at the cell specification and renders "anything that matches". This could be many cells, or no cell at all. On the other hand a `Cell` call is meant to render exactly one cell. It will raise an error if zero or several matching cells are found (unless the *placeholder* feature is enabled, the [reference manual](out/callisto-manual.pdf#nameddest=setting:placeholder)).
 
 Note: `In` and `Out` are implemented as simple variants of the `Cell` function. For example `In` is just `Cell` with the `output` argument set to `false`.
 
@@ -198,7 +198,7 @@ For example, if a code cell produced an error, by default the error message will
 
 Here we used the `ctx` dict to get the index of the cell being processed.
 
-See the [reference manual](callisto-manual.pdf#nameddest=handlers) for the list of handlers defined by default.
+See the [reference manual](out/callisto-manual.pdf#nameddest=handlers) for the list of handlers defined by default.
 
 ## Themes
 
@@ -231,7 +231,7 @@ For example, we might want to write Typst math in our Jupyter notebook, since th
 
 Here we started with the "notebook" theme dictionary and added our own handler for raw cells.
 
-For more information on theming, see the [reference manual](callisto-manual.pdf#nameddest=themes).
+For more information on theming, see the [reference manual](out/callisto-manual.pdf#nameddest=themes).
 
 
 ## Next

@@ -2057,10 +2057,10 @@ The following diagrams shows which handlers can call which other handlers in the
 
 #block(
   inset: -1cm,
-  image("handler-tree.svg"),
+  image("out/handler-tree.svg"),
 )
 
-#image("handler-tree-placeholders.svg")
+#image("out/handler-tree-placeholders.svg")
 
 The next sections describe these handlers in some details.
 
